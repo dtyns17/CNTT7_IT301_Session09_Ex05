@@ -8,8 +8,6 @@ class Node:
 
 
 class SlipStack:
-    # Phiếu in sau cùng nằm trên cùng (head).
-    # Khi chồng rỗng, pop() và peek() báo IndexError theo đặc tả.
     def __init__(self):
         self.head = None
         self._size = 0
